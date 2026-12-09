@@ -1,5 +1,5 @@
 # 💫 About Me:
-Dear reader,<br><br><br>Ingénieur IA spécialisé en Python et en IA générative (LLM, RAG). Je conçois et mets en production des agents IA et des assistants conversationnels avec LangChain, LangGraph et FastAPI. J'industrialise ces solutions dans le Cloud avec Docker, des pipelines CI/CD, des tests Pytest et de l'observabilité, en visant des systèmes fiables, maintenables et scalables.<br><br><br><br><br><br><br>
+<br><br><br>Ingénieur IA spécialisé en Python et en IA générative (LLM, RAG). Je conçois et mets en production des agents IA et des assistants conversationnels avec LangChain, LangGraph et FastAPI. J'industrialise ces solutions dans le Cloud avec Docker, des pipelines CI/CD, des tests Pytest et de l'observabilité, en visant des systèmes fiables, maintenables et scalables.<br><br><br><br><br><br><br>
 
 
 ## 🌐 Socials:
