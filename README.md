@@ -1,5 +1,5 @@
 # 💫 About Me:
-Dear reader,<br><br><br>I'm Karim, recent master graduate. My background revolve around programming, signal processing,applied math, AI and data engineering. It was my starting point during college days. I specialized later on in artificial intelligence through an engineering degree and a master degree.<br><br>I'm writing blogs about a diverse range of topics, from programming to AI subfields, mostly machine learning, deep learning applications in computer vision and natural language processing.<br><br><br><br><br><br><br>
+Dear reader,<br><br><br>Ingénieur IA spécialisé en Python et en IA générative (LLM, RAG). Je conçois et mets en production des agents IA et des assistants conversationnels avec LangChain, LangGraph et FastAPI. J'industrialise ces solutions dans le Cloud avec Docker, des pipelines CI/CD, des tests Pytest et de l'observabilité, en visant des systèmes fiables, maintenables et scalables.<br><br><br><br><br><br><br>
 
 
 ## 🌐 Socials:
